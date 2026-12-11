@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><title>3D Shaxmat — Mat taktikalari</title>
+<meta name="description" content="Interaktiv 3D shaxmat: mat taktikalari mashqlari va kompyuterga qarshi toʻliq partiya. Oʻzbek tilida."><meta name="theme-color" content="#070504"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="3D Shaxmat">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css?v=4"></head><body>
+<canvas id="c"></canvas><div id="b2"></div><button id="md">2D</button><button id="gmb">☰ Menyu</button><div class="vig"></div><div class="grain"></div>
+<div class="top"><div><span id="ttl"></span><span id="cnt"></span></div><small>Mat taktikalari · Azim Aslamov</small></div>
+<div class="panel"><div id="tx"><p id="desc"></p><p id="msg"></p></div>
+<div class="btns"><button class="n" id="pv">‹</button><button id="hn">Maslahat</button><button id="cm">Kamera</button><button id="rs">Qayta</button><button class="n" id="nx">›</button></div><div class="btns" id="gr" style="display:none"><button id="bpl">Debyut: erkin</button><button id="bdo">Reja: endi nima?</button></div><div class="btns" id="gd" style="display:none"><button id="bdl">⬇ Tahlilni yuklab olish</button></div></div>
+<div id="menu" class="ov on"><div class="mc">
+<div class="mt">3D Shaxmat</div><div class="ms">Azim Aslamov</div>
+<div class="mb">
+<button id="mles"><span class="ic">♟</span><b>Mat taktikalari</b><small>6 ta mashq: bir yurishda mat qiling</small></button>
+<button id="mgame"><span class="ic">🤖</span><b>Robot bilan oʻynash</b><small>Qiyinlik darajasini tanlang va toʻliq partiya oʻynang</small></button>
+<button id="mcont" style="display:none"><span class="ic">▶</span><b>Davom etish</b><small></small></button>
+<button id="mhelp" class="sec">Qanday oʻynaladi?</button>
+</div></div></div>
+<div id="lvl" class="ov"><div class="mc">
+<div class="mt sm">Qiyinlik darajasi</div><div class="ms">Oʻyin boshlanishidan oldin tanlang</div>
+<div class="mb">
+<button class="lv" data-l="1"><span class="ic">★</span><b>Oson</b><small>Robot ba’zan oddiy xato qiladi — yangi boshlovchilar uchun</small></button>
+<button class="lv" data-l="2"><span class="ic">★★</span><b>Oʻrta</b><small>Robot 2 yurish oldinga oʻylaydi</small></button>
+<button class="lv" data-l="3"><span class="ic">★★★</span><b>Qiyin</b><small>Robot 3 yurish oldinga oʻylaydi — eng kuchli daraja</small></button>
+<button id="lgo" class="go">Oʻyinni boshlash</button>
+<button id="lback" class="sec">‹ Orqaga</button>
+</div></div></div>
+<div id="help" class="ov"><div class="mc">
+<div class="mt sm">Qanday oʻynaladi?</div><div class="ms">Qisqacha qoʻllanma</div>
+<ul class="hp">
+<li><b>Mat taktikalari</b> — oq donalar bilan bir yurishda mat qiling. Donani bosing, soʻng yashil nuqtani. Qiynalsangiz «Maslahat» bosing.</li>
+<li><b>Robot bilan oʻynash</b> — siz oq, robot qora donalar bilan oʻynaydi. Daraja oʻyin boshlanishidan oldin tanlanadi.</li>
+<li><b>Reja: endi nima?</b> — robot yurganidan keyin nima qilish kerakligini aytadi. <b>↶</b> — yurishni qaytaradi.</li>
+<li><b>Tahlilni yuklab olish</b> — partiyangizdagi xatolar roʻyxati va PGN yozuvini .txt fayl qilib saqlaydi.</li>
+<li><b>Kamera</b> — doskani barmoq bilan aylantiring, ikki barmoq bilan yaqinlashtiring. «2D / 3D» tugmasi koʻrinishni almashtiradi.</li>
+<li><b>☰ Menyu</b> — istalgan vaqtda asosiy menyuga qaytaradi.</li>
+</ul>
+<div class="mb"><button id="hback" class="sec">‹ Orqaga</button></div>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js?v=4"></script></body></html>
