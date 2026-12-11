@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = 'shaxmat-v2';
+const VERSION = 'shaxmat-v3';
 const THREE_URL = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 

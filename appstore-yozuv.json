@@ -1,0 +1,18 @@
+{
+  "id": "shaxmat",
+  "repoName": "Shaxmat",
+  "title": "3D Shaxmat",
+  "category": "oyinlar",
+  "shortDesc": "Mat taktikalari va robotga qarshi 3D shaxmat.",
+  "fullDesc": "Uch o‘lchamli shaxmat doskasi: kamerani barmoq bilan aylantiring, 2D va 3D ko‘rinishni almashtiring.\\nMat taktikalari bo‘limida 6 ta mashq: orqa qator mati, skolyar mati, bo‘g‘ilgan mat, arab mati va boshqalar.\\nRobotga qarshi to‘liq partiya o‘ynang: uchta qiyinlik darajasi, maslahat, yurishni qaytarish, «Reja: endi nima?» yordamchisi va partiya tahlilini yuklab olish.\\nOflayn ishlaydi.",
+  "iconUrl": "https://azimaslamov.github.io/Shaxmat/icon-512.png",
+  "screenshots": [
+    "https://azimaslamov.github.io/Shaxmat/s1.jpg",
+    "https://azimaslamov.github.io/Shaxmat/s2.jpg",
+    "https://azimaslamov.github.io/Shaxmat/s3.jpg"
+  ],
+  "liveUrl": "https://azimaslamov.github.io/Shaxmat/",
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "installSelf": false
+}

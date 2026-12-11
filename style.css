@@ -47,10 +47,11 @@ html,body{height:100%;margin:0;overflow:hidden;background:#070504;color:var(--tx
 .lv.sel{border-color:var(--ac);background:rgba(232,178,90,.22);box-shadow:inset 0 0 0 2px var(--ac)}
 .hp{font-size:14.5px;line-height:1.5;margin:0 0 22px;padding:0;list-style:none}.hp li{margin:0 0 11px;padding-left:16px;position:relative}.hp li::before{content:"•";color:var(--ac);position:absolute;left:0}
 .btns button:disabled{opacity:.5}
-#tx{max-height:min(28svh,130px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#tx{height:min(120px,24svh);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 #tx p:last-child{margin-bottom:0}
 .top{padding-right:112px}
 body.gmode #desc{display:none}
+body.gmode #tx{height:min(84px,20svh)}
 body.gmode .panel{padding:10px 12px}
 body.gmode .btns{margin-top:6px}
 body.gmode .btns button{padding:8px 4px;font-size:13px}
